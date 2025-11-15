@@ -39,24 +39,22 @@ The application focuses on clean structure, simple components, and clear communi
 
 ### **Home Page**
 
-```
 <img width="992" height="455" alt="image" src="https://github.com/user-attachments/assets/554ff50e-79a7-476a-94ae-efde66831934" />
 
-```
 
 ### **Short URL Generated**
 
-```
+
 <img width="992" height="455" alt="image" src="https://github.com/user-attachments/assets/64b858c2-5c58-497a-a463-3edb7ae4d9d6" />
 
-```
+
 
 ### **Redirection Working**
 
-```
+
 <img width="1023" height="596" alt="image" src="https://github.com/user-attachments/assets/b2310b36-b7ae-4727-9757-c5f9b787e7ec" />
 
-```
+
 
 ---
 
